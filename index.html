@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Hair Salon Sample Designs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f4efe9;--ink:#241d1a;--muted:#6f625b;--card:#fffaf4;--line:#e2d5c8}
+@media(prefers-color-scheme:dark){:root{--bg:#171310;--ink:#f5ece3;--muted:#c3b2a4;--card:#221b17;--line:#3a2f28}}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",system-ui,sans-serif;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button,a{min-height:48px}
+.chooser{max-width:1100px;margin:auto;padding:28px 18px 18px;text-align:center}
+.chooser h1{font-family:"Playfair Display",serif;font-size:clamp(2rem,6vw,3.4rem);line-height:1.05;margin:0 0 10px}
+.chooser p{color:var(--muted);font-size:1.08rem;margin:0 auto 20px;max-width:620px;line-height:1.5}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:680px;margin:auto}
+.tab{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:16px;padding:16px 12px;font:inherit;font-weight:700;font-size:1.05rem;cursor:pointer}
+.tab small{display:block;font-weight:400;color:var(--muted);margin-top:4px}
+.tab[aria-selected="true"]{border-color:#b76e79;box-shadow:0 8px 24px rgba(90,50,40,.18)}
+.note{font-size:.95rem!important;margin-top:16px!important}
+.sample{max-width:1100px;margin:10px auto 40px;overflow:hidden}
+@media(min-width:760px){.sample{border-radius:28px;box-shadow:0 24px 60px rgba(40,25,15,.22)}}
+[hidden]{display:none!important}
+/* Sample 1 */
+.s1{background:#fffaf6;color:#33231f}
+.s1 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px}
+.s1 .logo{font-family:"Playfair Display",serif;font-size:1.55rem;font-weight:700}
+.s1 .logo span{color:#b76e79}
+.s1 .call{background:#b76e79;color:white;text-decoration:none;font-weight:700;padding:13px 20px;border-radius:999px;display:inline-flex;align-items:center}
+.s1 .hero{position:relative;min-height:560px;display:flex;align-items:flex-end}
+.s1 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s1 .hero-text{position:relative;margin:22px;background:rgba(255,250,246,.94);padding:28px;border-radius:22px;max-width:540px}
+.s1 h2{font-family:"Playfair Display",serif;font-size:clamp(2.3rem,7vw,4rem);line-height:1.02;margin:0 0 12px}
+.s1 h2 em{color:#b76e79}
+.s1 .hero-text p{line-height:1.6;color:#6b554d;margin:0 0 20px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;font-weight:700;padding:14px 22px;border-radius:999px}
+.s1 .btn.main{background:#33231f;color:#fff}
+.s1 .btn.ghost{border:2px solid #b76e79;color:#8f4653}
+.section{padding:42px 22px}
+.section h3{font-family:"Playfair Display",serif;font-size:2rem;margin:0 0 6px;text-align:center}
+.sub{text-align:center;color:#7a665e;margin:0 0 26px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.service{background:white;border:1px solid #f0ded6;border-radius:18px;padding:22px}
+.service b{font-size:1.12rem}
+.service p{color:#7a665e;line-height:1.5}
+.price{font-family:"Playfair Display",serif;font-size:1.7rem;color:#b76e79;font-weight:700}
+.gallery{display:grid;grid-template-columns:1.2fr .8fr;gap:12px}
+.gallery img{width:100%;height:100%;min-height:260px;object-fit:cover;border-radius:18px;display:block}
+.gallery img:last-child{grid-column:1/-1;min-height:300px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;text-align:center}
+.info div{background:#f7e9e4;border-radius:18px;padding:24px}
+.info b{display:block;font-size:1.1rem;margin-bottom:6px}
+/* Sample 2 */
+.s2{background:#111;color:#f5efe4;font-family:"DM Sans",sans-serif}
+.s2 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 22px;border-bottom:1px solid #332b1d}
+.s2 .logo{font-family:Oswald,sans-serif;font-size:1.5rem;letter-spacing:.08em;text-transform:uppercase}
+.s2 .logo span{color:#d4a017}
+.s2 .call{background:#d4a017;color:#111;text-decoration:none;font-weight:800;padding:13px 20px;display:inline-flex;align-items:center}
+.s2 .hero{position:relative;min-height:620px;display:flex;align-items:flex-end}
+.s2 .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.s2 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.88))}
+.s2 .hero-text{position:relative;z-index:1;padding:30px 24px;max-width:680px}
+.s2 .kicker{color:#d4a017;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.s2 h2{font-family:Oswald,sans-serif;text-transform:uppercase;font-size:clamp(2.8rem,9vw,5.2rem);line-height:.98;margin:10px 0}
+.s2 .hero-text p{color:#e8ddc9;line-height:1.6;font-size:1.08rem}
+.s2 .btn.main{background:#d4a017;color:#111;border-radius:4px}
+.s2 .btn.ghost{border:2px solid #f5efe4;color:#fff;border-radius:4px}
+.s2 .section h3{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.s2 .sub{color:#bdb09a}
+.s2 .service{background:#1c1915;border:1px solid #3a3122;border-radius:6px}
+.s2 .service p{color:#bdb09a}
+.s2 .price{font-family:Oswald,sans-serif;color:#d4a017}
+.s2 .gallery img{border-radius:6px}
+.s2 .info div{background:#1c1915;border:1px solid #3a3122;border-radius:6px}
+footer{padding:24px;text-align:center}
+.s1 footer{background:#33231f;color:#fff}
+.s2 footer{border-top:1px solid #332b1d;color:#bdb09a}
+@media(max-width:560px){.tabs{grid-template-columns:1fr 1fr}.s1 .hero{min-height:520px}.s1 .hero-text{margin:14px;padding:22px}.gallery{grid-template-columns:1fr 1fr}.gallery img{min-height:210px}}
+</style>
+</head>
+<body>
+<!-- BESTIE, EASY CHANGE HERE:
+  Search Glow = Sample 1 name
+  Search Sharp = Sample 2 name
+  Search 555-0142 = phone
+  Search $45 / $85 / $35 / $60 = Sample 1 prices
+  Search $25 / $30 / $15 / $35 = Sample 2 prices
+  Pictures are separate files: picture1.jpg to picture8.jpg
+  This index.html is SMALL, so GitHub can show the code.
+-->
+
+<header class="chooser">
+  <h1>2 sample designs for her salon</h1>
+  <p>Tap one, show her the page, and ask: <strong>“Which one do you like?”</strong></p>
+  <div class="tabs" role="tablist" aria-label="Choose a sample design">
+    <button class="tab" id="tab1" role="tab" aria-selected="true" aria-controls="sample1">Sample 1<small>Elegant salon · pink &amp; white</small></button>
+    <button class="tab" id="tab2" role="tab" aria-selected="false" aria-controls="sample2">Sample 2<small>Barber style · black &amp; gold</small></button>
+  </div>
+  <p class="note">Sample name, pictures, prices and phone. Later we change them to her real name, her pictures, her prices and her phone.</p>
+</header>
+
+<main>
+<!-- SAMPLE 1 -->
+<article class="sample s1" id="sample1" role="tabpanel" aria-labelledby="tab1">
+  <div class="top"><div class="logo">Glow <span>Hair Salon</span></div><a class="call" href="tel:+12405550142">Call now</a></div>
+  <section class="hero">
+    <img src="practice.JPG" alt="Beautiful elegant hair salon with a stylist finishing a client's long hair">
+    <div class="hero-text">
+      <h2>Beautiful hair, <em>made for you.</em></h2>
+      <p>Haircuts, colour and styling in a calm, beautiful salon. Walk in feeling tired — walk out feeling new.</p>
+      <div class="btns"><a class="btn main" href="tel:+12405550142">Book your chair</a><a class="btn ghost" href="#s1-services">See prices</a></div>
+    </div>
+  </section>
+  <section class="section" id="s1-services">
+    <h3>Services &amp; prices</h3><p class="sub">Sample prices — her real prices go here.</p>
+    <div class="services">
+      <div class="service"><b>Haircut &amp; style</b><p>Cut, wash and a beautiful finish.</p><div class="price">$45</div></div>
+      <div class="service"><b>Hair colour</b><p>New colour, roots or highlights.</p><div class="price">$85</div></div>
+      <div class="service"><b>Blowout</b><p>Smooth, shiny hair for your special day.</p><div class="price">$35</div></div>
+      <div class="service"><b>Braids &amp; updo</b><p>For weddings, parties and photos.</p><div class="price">$60</div></div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <h3>Our work</h3><p class="sub">Her real customer pictures go here.</p>
+    <div class="gallery">
+      <img src="picture2.jpg" alt="Woman with long, shiny golden waves after styling">
+      <img src="picture3.jpg" alt="Client sitting in a salon chair with her stylist behind her">
+      <img src="picture4.jpg" alt="Inside the elegant salon with green chairs and mirrors">
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="info">
+      <div><b>Open hours</b>Mon – Sat<br>9:00 AM – 7:00 PM</div>
+      <div><b>Visit us</b>Her salon address<br>goes here</div>
+      <div><b>Call or text</b>(240) 555-0142<br>Sample phone</div>
+    </div>
+  </section>
+  <footer>Glow Hair Salon · Sample design 1</footer>
+</article>
+
+<!-- SAMPLE 2 -->
+<article class="sample s2" id="sample2" role="tabpanel" aria-labelledby="tab2" hidden>
+  <div class="top"><div class="logo">Sharp <span>Cuts</span></div><a class="call" href="tel:+12405550142">CALL NOW</a></div>
+  <section class="hero">
+    <img src="picture5.jpg" alt="Woman barber cutting a client's hair in a stylish barbershop">
+    <div class="hero-text">
+      <div class="kicker">Haircut · Barber · Style</div>
+      <h2>Look sharp.<br>Feel confident.</h2>
+      <p>Clean cuts and fresh styles for women and men. Sit in the chair — leave looking your best.</p>
+      <div class="btns"><a class="btn main" href="tel:+12405550142">Book a haircut</a><a class="btn ghost" href="#s2-services">See prices</a></div>
+    </div>
+  </section>
+  <section class="section" id="s2-services">
+    <h3>Services &amp; prices</h3><p class="sub">Sample prices — her real prices go here.</p>
+    <div class="services">
+      <div class="service"><b>Haircut</b><p>Clean cut, shaped your way.</p><div class="price">$25</div></div>
+      <div class="service"><b>Fade</b><p>Sharp fade, clean lines.</p><div class="price">$30</div></div>
+      <div class="service"><b>Beard trim</b><p>Shape, line-up and finish.</p><div class="price">$15</div></div>
+      <div class="service"><b>Cut + beard</b><p>The full fresh look.</p><div class="price">$35</div></div>
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <h3>The chair</h3><p class="sub">Her real shop pictures go here.</p>
+    <div class="gallery">
+      <img src="picture6.jpg" alt="Woman barber carefully cutting a client's hair with scissors">
+      <img src="picture7.jpg" alt="Close-up haircut in a barber chair">
+      <img src="picture8.jpg" alt="Inside the barbershop with a client in the chair">
+    </div>
+  </section>
+  <section class="section" style="padding-top:0">
+    <div class="info">
+      <div><b>OPEN HOURS</b>Mon – Sat<br>9:00 AM – 7:00 PM</div>
+      <div><b>VISIT US</b>Her shop address<br>goes here</div>
+      <div><b>CALL OR TEXT</b>(240) 555-0142<br>Sample phone</div>
+    </div>
+  </section>
+  <footer>SHARP CUTS · SAMPLE DESIGN 2</footer>
+</article>
+</main>
+<script>
+var tabs=[document.getElementById('tab1'),document.getElementById('tab2')];
+var panels=[document.getElementById('sample1'),document.getElementById('sample2')];
+tabs.forEach(function(tab,i){
+  tab.addEventListener('click',function(){
+    tabs.forEach(function(t,j){t.setAttribute('aria-selected',j===i?'true':'false');panels[j].hidden=j!==i;});
+    panels[i].scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+</script>
+</body>
+</html>
